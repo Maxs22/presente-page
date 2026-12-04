@@ -26,7 +26,7 @@
     <div class="wrap">
       <article>
         <h1>Política de privacidad</h1>
-        <p class="updated">Última actualización: 2 de noviembre de 2026</p>
+        <p class="updated">Última actualización: 4 de diciembre de 2026</p>
 
         <p>Presente es una aplicación para Android que avisa a una familia cuando el teléfono de un integrante mayor que vive solo deja de mostrar su actividad habitual. Esta política explica qué datos recolectamos, para qué los usamos, con quién los compartimos y cómo puedes ejercer tus derechos.</p>
 
@@ -40,6 +40,7 @@
 
         <div class="callout">
           <strong>Consentimiento de la persona mayor.</strong> Quien instala y vincula Presente en el teléfono de otra persona declara haberle explicado qué hace la app y contar con su consentimiento libre e informado. Presente no debe usarse para vigilar a alguien sin su conocimiento.
+          <br><br>Antes de compartir cualquier señal, la app le muestra a la persona mayor qué se comparte, con quién y para qué: <em>“Para avisar a tu familia si no vemos señales de actividad y ayudarle a decidir cuándo contactarte. Presente no es un servicio de emergencias.”</em> Guardamos la fecha y la versión del texto aceptado; si el texto cambia, se le vuelve a pedir. Puede pausar el envío por 2 o 24 horas o dejar de compartir cuando quiera, y “Necesito ayuda” sigue funcionando durante una pausa.
         </div>
 
         <h2>Qué datos recolectamos</h2>
@@ -49,6 +50,7 @@
           <li>Datos de la cuenta de Google con la que inicias sesión: nombre, correo electrónico, foto de perfil y un identificador de usuario.</li>
           <li>La configuración del círculo: integrantes, orden de aviso, nombre de la persona mayor y horario de aviso matutino.</li>
           <li>El token de notificaciones de tu teléfono, para enviarte los avisos.</li>
+          <li>Tu número de teléfono, solo si decides cargarlo, para que la persona mayor pueda llamarte desde la app.</li>
           <li>Tus acciones sobre los avisos, como “Me hago cargo” o “Ya lo resolví”, con la fecha y hora.</li>
           <li>El estado de la suscripción: plan, período de prueba y fecha de vencimiento. No recibimos ni guardamos datos de tarjetas: los pagos los procesa Google Play.</li>
         </ul>
@@ -59,7 +61,10 @@
           <li>El contador de pasos del teléfono, para saber si la persona se movió y a qué hora.</li>
           <li>Cuándo conecta o desconecta el cargador, el nivel de batería y si está cargando.</li>
           <li>Sus respuestas a “¿Todo bien?” y los pedidos de “Necesito ayuda”.</li>
+          <li>Qué permisos que la app necesita están desactivados, para avisar a la familia.</li>
+          <li>La aceptación del texto de consentimiento (fecha y versión), las pausas y la decisión de dejar de compartir.</li>
           <li>El token de notificaciones del teléfono y el código aleatorio que lo identifica.</li>
+          <li>Un identificador cifrado del teléfono, calculado en el propio teléfono a partir de su ID de Android. El ID real nunca sale del teléfono. Lo usamos solo para que la prueba gratis se use una vez por teléfono.</li>
         </ul>
 
         <h3>Datos técnicos</h3>
@@ -77,10 +82,13 @@
           <li>Avisar cuando el teléfono deja de comunicarse o tiene poca batería.</li>
           <li>Enviar a toda la familia los pedidos de “Necesito ayuda”.</li>
           <li>Mostrar a los familiares la actividad del día y el estado del teléfono.</li>
-          <li>Gestionar el período de prueba y la suscripción.</li>
+          <li>Gestionar el período de prueba y la suscripción, y evitar que la prueba gratis se repita con el mismo teléfono.</li>
           <li>Mantener la seguridad del servicio y corregir errores.</li>
         </ul>
         <p>No usamos los datos para publicidad, no los vendemos y no creamos perfiles con fines comerciales.</p>
+
+        <h2>Prueba gratis y suscripción</h2>
+        <p>Cada familia tiene 14 días de prueba gratis. Si el teléfono de la persona mayor ya usó la prueba en otra familia, la familia nueva empieza sin días gratis. Cuando termina la prueba o la suscripción, sin período de gracia, se pausan los reportes y la detección automática; ambas apps lo explican y los pedidos de “Necesito ayuda” siguen funcionando.</p>
 
         <h2>Con quién los compartimos</h2>
         <p>Solo con los proveedores que necesitamos para que Presente funcione, que los tratan por nuestra cuenta:</p>
@@ -91,6 +99,7 @@
               <tr><td>Supabase</td><td>Base de datos, inicio de sesión y servidor que evalúa los avisos.</td><td>Estados Unidos</td></tr>
               <tr><td>Google (Firebase Cloud Messaging)</td><td>Entrega de las notificaciones a los teléfonos.</td><td>Estados Unidos y otros países</td></tr>
               <tr><td>Google (Inicio de sesión y Google Play)</td><td>Inicio de sesión de los familiares, distribución de la app y cobro de la suscripción.</td><td>Estados Unidos y otros países</td></tr>
+              <tr><td>Google (Firebase Crashlytics)</td><td>Informes de fallas y errores de la app, para corregirlos.</td><td>Estados Unidos y otros países</td></tr>
               <tr><td>RevenueCat</td><td>Gestión del estado de la suscripción.</td><td>Estados Unidos</td></tr>
             </tbody>
           </table>
@@ -101,13 +110,13 @@
         <p>Los servidores de nuestros proveedores están fuera de Argentina, principalmente en Estados Unidos. Al usar Presente, los datos se transfieren a esos países con las medidas de seguridad y los compromisos contractuales que ofrecen dichos proveedores.</p>
 
         <h2>Cuánto tiempo los guardamos</h2>
-        <p>Conservamos los datos mientras el círculo familiar esté activo. Si pides eliminar tu cuenta o desvincular el teléfono de la persona mayor, borramos los datos asociados dentro de los 30 días, salvo los que una ley nos obligue a conservar. Los intentos fallidos de vinculación se borran al día siguiente.</p>
+        <p>Conservamos los datos mientras el círculo familiar esté activo. Dejar de compartir, desvincular el teléfono o desinstalar la app detiene el envío de nuevas señales, pero no borra los datos ya guardados: el historial se conserva para la familia. Para borrarlos, envía una solicitud de eliminación; la procesamos dentro de los 30 días, salvo los datos que una ley nos obligue a conservar. Los intentos fallidos de vinculación se borran al día siguiente.</p>
 
         <h2>Seguridad</h2>
         <p>Toda la comunicación viaja cifrada. El código que identifica al teléfono de la persona mayor se guarda en el servidor solo en forma de huella criptográfica, el acceso a la base de datos está restringido y la app no guarda copias de seguridad de esos datos en la nube de Google. Ningún sistema es infalible, pero trabajamos para proteger la información.</p>
 
         <h2>Tus derechos</h2>
-        <p>Puedes pedir acceso, rectificación, actualización o supresión de tus datos, y retirar tu consentimiento en cualquier momento, escribiendo a <a href="mailto:mrmendez.dev@gmail.com">mrmendez.dev@gmail.com</a>. La persona mayor también puede ejercer estos derechos directamente o pedir que se desvincule su teléfono. Para eliminar tu cuenta, sigue los pasos de <a href="eliminar-cuenta.html">Eliminar cuenta y datos</a>.</p>
+        <p>Puedes pedir acceso, rectificación, actualización o supresión de tus datos, y retirar tu consentimiento en cualquier momento, escribiendo a <a href="mailto:mrmendez.dev@gmail.com">mrmendez.dev@gmail.com</a>. La persona mayor también puede ejercer estos derechos directamente, sin cuenta de Google. Para eliminar datos puedes registrar la solicitud desde la app (menú ⋮ → Privacidad y borrado de datos) o seguir los pasos de <a href="eliminar-cuenta.html">Eliminar cuenta y datos</a>.</p>
         <p>El titular de los datos personales tiene la facultad de ejercer el derecho de acceso a los mismos en forma gratuita a intervalos no inferiores a seis meses, salvo que se acredite un interés legítimo al efecto conforme lo establecido en el artículo 14, inciso 3 de la Ley N.º 25.326.</p>
         <p>La AGENCIA DE ACCESO A LA INFORMACIÓN PÚBLICA, en su carácter de Órgano de Control de la Ley N.º 25.326, tiene la atribución de atender las denuncias y reclamos que interpongan quienes resulten afectados en sus derechos por incumplimiento de las normas vigentes en materia de protección de datos personales.</p>
 
